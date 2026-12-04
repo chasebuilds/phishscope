@@ -129,6 +129,11 @@ Prasad, A. and Chandra, S. (2024). *PhiUSIIL: A diverse security profile empower
 
 Dataset: PhiUSIIL Phishing URL Dataset, UCI Machine Learning Repository (id 967), https://archive.ics.uci.edu/dataset/967/phiusiil+phishing+url+dataset, licensed CC BY 4.0. 235,795 rows (134,850 legitimate, 100,945 phishing); 235,370 after removing duplicate URLs. Only the `URL` and `label` columns are used for training; a few other columns are read for the leakage audit. Raw data is downloaded to `data/raw/`, which is gitignored, and is never committed.
 
+## Related projects
+
+- [eml-trace](https://github.com/chasebuilds/eml-trace): offline header and DKIM/SPF/DMARC forensics for the whole message, not just its URLs.
+- [dns-zone-lint](https://github.com/chasebuilds/dns-zone-lint): checks your own SPF, DMARC and DKIM records before attackers rely on their gaps.
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
